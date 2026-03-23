@@ -1,0 +1,52 @@
+/*HEADER*/
+.header-container { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.logo img { display:block; height:130px; width:auto; text-align:center; margin-top:0px; margin-left:400px;}
+.menu-inline { display:flex; gap:15px; margin-right: 400px; font-size: 20px; align-items: center;}
+.menu-inline a { padding:0px 0px; text-decoration:none; color:#0645AD; border-radius:10px; }
+.menu-inline a:hover { text-decoration:inline; background:rgba(6,69,173,.08); }
+.menu {background-color: #d6d6d6; width: 100%; height: auto; padding: 0px; box-shadow: 0 4px 8px rgba(0.2, 0, 0, 0.2), 0 -4px 8px rgba(0, 0, 0, 0.15); margin-top: 10px; position:absolute; color:#0645AD;}
+
+/*ESCOPO*/
+.conteudo {max-width: 1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:24px;}
+.conteudo2 {max-width: 1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:24px; margin-top: -100px; margin-bottom: 100px;}
+.texto{flex: 1 1 50%;padding-top:0;}
+.texto h1{margin: 0;font-size: 32px;line-height: 1.2;white-space: nowrap; color:#0645AD; margin-top: 100px;}
+.texto h2{color:#0645AD; margin:0}
+.texto2{flex: 1 1 50%;padding-top:0;}
+.texto2 h1{margin: 0;font-size: 32px;line-height: 1.2;white-space: nowrap; color:#0645AD; margin-top: 300px;}
+.texto2 h2{color:#0645AD; margin:0}
+.imagem2{flex: 1 1 50%;display: flex;justify-content: flex-end;}
+.imagem3{flex: 1 1 50%;display: flex;justify-content: flex-end;}
+.foto-medico{max-width: 500px;height:auto;display: block;margin-top:100px; margin-bottom:-10px;}
+.atendimento{max-width: 400px;height:auto;display: block;margin-top:100px; margin-bottom:-100px;}
+.atendimento2{max-width: 400px;height:auto;display: block;margin-top:100px; margin-bottom:-100px;}
+.faixa-texto{max-width: 1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:24px;padding-top: 200px;margin-bottom: -100px;}
+.faixa-container{max-width: 1100px;margin: 0 auto;text-align: center;}
+.faixa-container h2 {color:#0645AD;}
+.servicos {max-width: 1200px;margin: 40px auto;display: flex;justify-content: space-between;gap: 20px;text-align: center; margin-top: 100px; margin-bottom: 130px;}
+.item {flex: 1;}
+.item img {max-width: 100%;height: auto;display: block;margin: 0 auto 10px;}
+.item p {margin: 0;font-size: 16px;color: #d6d6d6;}
+.formulario {margin-top: 100px;}
+
+
+/*RODAPE*/
+.rodape { background-color: #d6d6d6; box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.15); padding: 10px;}
+.rodape-container { max-width: 900px; margin: 0 auto;display: flex; justify-content: space-between;}
+.logo2 {text-align:center; height: 0px; margin-left: 150px;}
+.slogan {margin-right: 450px;color:#0645AD;}
+.redes {color: color:#0645AD; margin-right: 10px; text-decoration: inline;}
+.coluna {padding: 0 30px;border-left: 1px solid white;}
+.coluna p {margin: 8px 0;}
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+
